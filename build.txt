@@ -1,0 +1,5 @@
+displayName = Sort Played Worlds First
+author = Moonlight Glint
+version = 1.0
+modReferences = PegasusLib
+side = Client

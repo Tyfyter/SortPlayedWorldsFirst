@@ -1,0 +1,31 @@
+Configs: {
+	SPWFConfig: {
+		DisplayName: Options
+
+		flagWhichWorlds: {
+			Label: Worlds to flag:
+			Tooltip: ""
+		}
+
+		visitedFlag: {
+			Label: Visited World Icon
+			Tooltip: ""
+		}
+
+		unvisitedFlag: {
+			Label: Unvisited World Icon
+			Tooltip: ""
+		}
+
+		sortWorlds: {
+			Label: Sort Worlds
+			Tooltip: If this is disabled, world sorting will not be changed
+		}
+	}
+
+	ShowVisitedWorlds: {
+		Tooltip: ""
+		Visited.Label: Visited Worlds
+		Unvisited.Label: Unvisited Worlds
+	}
+}
