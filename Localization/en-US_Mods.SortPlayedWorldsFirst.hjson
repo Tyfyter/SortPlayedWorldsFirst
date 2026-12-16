@@ -17,15 +17,79 @@ Configs: {
 			Tooltip: ""
 		}
 
+		newFlag: {
+			Label: New World Icon
+			Tooltip: ""
+		}
+
 		sortWorlds: {
-			Label: Sort Worlds
-			Tooltip: If this is disabled, world sorting will not be changed
+			Label: Sort Played Worlds First
+			Tooltip: ""
+		}
+
+		sortNewWorlds: {
+			Label: Sort New Worlds First
+			Tooltip: ""
+		}
+
+		disableSortingChanges: {
+			Label: disable Sorting Changes
+			Tooltip: ""
+		}
+
+		CategoryOrder: {
+			Label: Category Order
+			Tooltip: ""
+		}
+
+		FlagWhichWorlds: {
+			Label: Flag Which Worlds
+			Tooltip: ""
+		}
+
+		VisitedFlag: {
+			Label: Visited Flag
+			Tooltip: ""
+		}
+
+		UnvisitedFlag: {
+			Label: Unvisited Flag
+			Tooltip: ""
+		}
+
+		NewFlag: {
+			Label: New Flag
+			Tooltip: ""
+		}
+
+		DisableSortingChanges: {
+			Label: Disable Sorting Changes
+			Tooltip: ""
 		}
 	}
 
 	ShowVisitedWorlds: {
 		Tooltip: ""
-		Visited.Label: Visited Worlds
-		Unvisited.Label: Unvisited Worlds
+
+		Visited: {
+			Label: Visited Worlds
+			Tooltip: ""
+		}
+
+		Unvisited: {
+			Label: Unvisited Worlds
+			Tooltip: ""
+		}
+
+		New: {
+			Label: New Worlds
+			Tooltip: ""
+		}
 	}
+
+	"WorldCategory[].Tooltip": ""
 }
+
+New: New Worlds
+Visited: Visited Worlds
+Unvisited: Unvisited Worlds

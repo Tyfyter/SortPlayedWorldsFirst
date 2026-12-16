@@ -5,11 +5,11 @@
 
 	<!-- General -->
 	<PropertyGroup>
-		
+		<LangVersion>preview</LangVersion>
 	</PropertyGroup>
 	<ItemGroup>
 	  <Reference Include="PegasusLib">
-	    <HintPath>..\ModAssemblies\PegasusLib_v1.0.7.dll</HintPath>
+	    <HintPath>..\ModAssemblies\PegasusLib_v1.1.5.1.dll</HintPath>
 	  </Reference>
 	</ItemGroup>
 
